@@ -8,4 +8,4 @@ Visual Studio 2017:
 
 <br>
 Setting up Code Snippets in Visual Studio:<br>
-<p>Tools > Code Snippets Mgr > Language:C# > Add location.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;Tools > Code Snippets Mgr > Language:C# > Add location.</p>
