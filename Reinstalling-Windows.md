@@ -2,12 +2,13 @@
 It's most secure to use as your daily Windows account an account without administrative privileges. So when installing programs, try to install for all users.
 
 **Old Photo Viewer:**<br>
-Download [this](https://github.com/BrandonAlter/Personal-wiki/blob/main/Activate-Photo-Viewer-on-Windows-10.zip) .reg script, and double-click it to unhide the old, pre-Windows-10 Photo Viewer in the registry. (You can open the script in notepad to see what it does.) 
+The pre-Windows 10 Photo Viewer is still in Windows, but is hidden. To unhide it in the registry, download [this](https://github.com/BrandonAlter/Personal-wiki/blob/main/Activate-Photo-Viewer-on-Windows-10.zip) .reg script, and double-click it. (You can open the script in notepad to see what it does.) 
 
-This is the photo viewer with a white background, and zooming in pixelates the image. The new Windows 10 image viewer can still be used normally. (It has a black background, and zooming in is smooth.)
+1. This is the photo viewer with a white background, and zooming in pixelates the image.
+1. The new Windows 10 image viewer can still be used normally. (It has a black background, and zooming in is smooth.)
 
 ----
-#2. Turn off Hibernate: 
+# 2. Turn off Hibernate: 
 Hibernate saves the session to the hard drive, and powers off the computer. If you never use it, turning it off removes the Hiberfil.sys file, which is ~7gb. 
 
 Costs of using hibernate:
@@ -30,8 +31,11 @@ Visual Studio 2017:
 1. \AppData\Local\Microsoft\VisualStudio\
 1. \AppData\Roaming\Microsoft\VisualStudio\
 
-**Setting up Code Snippets:** Tools > Code Snippets Mgr > Language:C#. Add location.
+
+**Setting up Code Snippets:**<br>
+Tools > Code Snippets Mgr > Language:C#. Add location.
 
 ----
 # 4. Desktop shortcuts:
-RMB on desktop > Create Shortcut > Paste location: ms-settings:nightlight
+RMB on desktop > Create Shortcut > Paste location:<br>
+ms-settings:nightlight
