@@ -29,16 +29,16 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 
 ----
 # 4. Transferring preferences:
-1. Most applications' preferences are in: _User/AppData/Roaming_. 
+1. Most applications' preferences are in: _[User]/AppData/Roaming_. 
     * (If the _AppData_ directory isn't visible, search for _Show Hidden Files_ and turn it on.)
-1. iTunes preferences are in: _User/Music/iTunes_.
+1. iTunes preferences are in: _[User]/Music/iTunes_.
 1. [Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
 <br><br><br>
 
 ----
 # 5. Shortcuts:
 To create shortcuts to Windows functions:<br>
-&nbsp;&nbsp;RMB on a window or the desktop > Create Shortcut > Paste location.
+&nbsp;&nbsp;RMB on the desktop > Create Shortcut > Paste location:
 
 1. ms-settings:nightlight<br>
 2. ms-settings:windowsupdate
