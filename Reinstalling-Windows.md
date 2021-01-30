@@ -17,7 +17,7 @@ To turn hibernation off: run Command prompt as admin and type: powercfg -h off.
 
 ----
 # 3. Transferring preferences:
-1. iTunes: the library is not in AppData, but rather in User/Music/iTunes.
+1. iTunes: the library is not in AppData, but rather in _User/Music/iTunes_.
 1. cat
 <br><br><br>
 
