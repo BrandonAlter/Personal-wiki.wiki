@@ -13,8 +13,8 @@ To turn hibernation off: Command prompt as admin: powercfg -h off.
 
 ----
 # 3. Transferring preferences.
-1.**iTunes:**  the library is in User/Music/iTunes, not AppData.
-1.[Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences/).
+1.iTunes: the library is not in AppData, but rather in User/Music/iTunes.
+1.[Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
 ----
 # 4. Desktop shortcuts:
 RMB on desktop > Create Shortcut > Paste location:<br>
