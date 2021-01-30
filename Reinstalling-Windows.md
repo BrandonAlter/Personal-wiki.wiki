@@ -1,10 +1,10 @@
 # 1. Programs:
 When installing programs, try to install for all users. It's most secure to use as your daily Windows account an account without administrative privileges.
 
-**Old Photo Viewer: **
-Download [this](https://github.com/BrandonAlter/Personal-wiki/blob/main/Old-Photo-Viewer-on-Windows-10/Activate%20old%20Windows%20Photo%20Viewer%20on%20Windows%2010.reg) .reg script, and double-click it to unhide the old, pre-Windows-10 Photo Viewer in the registry. (You can open the script in notepad to see what it does.) 
+**Old Photo Viewer:**
+Download [this](https://github.com/BrandonAlter/Personal-wiki/blob/main/Activate-Photo-Viewer-on-Windows-10.zip) .reg script, and double-click it to unhide the old, pre-Windows-10 Photo Viewer in the registry. (You can open the script in notepad to see what it does.) 
 
-This is the image viewer with a white background, and zooming in pixelates the image. The new image viewer (black background, and zooming in is smooth) can still be used normally. 
+This is the photo viewer with a white background, and zooming in pixelates the image. The new Windows 10 image viewer can still be used normally. (It has a black background, and zooming in is smooth.)
 
 ----
 #2. Turn off Hibernate: 
@@ -20,7 +20,9 @@ To turn hibernation off: Command prompt as admin: powercfg -h off.
 # 3. Transferring preferences.
 **iTunes:**  library is in Agesilaus/Music/iTunes, not AppData.
 
+
 **Visual Studio preferences:**
+
 Visual Studio 2015: \Documents\Visual Studio 2015
 
 Visual Studio 2017:
