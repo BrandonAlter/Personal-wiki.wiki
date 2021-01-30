@@ -17,9 +17,11 @@ Hibernate saves the session to the hard drive, and powers off the computer. If y
 
 Costs of using hibernate:
 1. "When computers boot from being powered off, there's a surge of power. Doing so frequently throughout the day can decrease the lifespan of the PC."[^](https://www.pandasecurity.com/en/mediacenter/tips/turn-computer-off/)
-1. Writing the session to the hard disk decreases the lifespan of the disk. (And when hibernate is enabled, is Windows frequently writing to the Hiberfil.sys file?)
+1. Writing the session to the hard disk decreases the lifespan of the disk. (And when Hibernate is enabled, is Windows frequently writing to the Hiberfil.sys file?)
 
-To turn hibernation off: run Command prompt as admin and type: powercfg -h off.
+(These costs aren't incurred by Sleep, which merely puts the computer in a low-power state.)
+
+To turn Hibernation off: run Command prompt as admin and type: powercfg -h off.
 <br><br><br>
 
 ----
