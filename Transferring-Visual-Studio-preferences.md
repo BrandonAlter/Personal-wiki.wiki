@@ -1,3 +1,5 @@
+Preferences locations:
+
 Visual Studio 2015:
 * Documents\Visual Studio 2015
 
