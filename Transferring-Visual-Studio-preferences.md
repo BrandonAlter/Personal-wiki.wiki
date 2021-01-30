@@ -5,8 +5,8 @@ Visual Studio 2015:
 
 
 Visual Studio 2017:
-1. \AppData\Local\Microsoft\VisualStudio\
-1. \AppData\Roaming\Microsoft\VisualStudio\
+1. User\AppData\Local\Microsoft\VisualStudio\
+1. User\AppData\Roaming\Microsoft\VisualStudio\
 
 <br><br>
 # Setting up Code Snippets in Visual Studio:
