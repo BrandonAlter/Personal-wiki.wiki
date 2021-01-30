@@ -23,7 +23,8 @@ To turn hibernation off: Command prompt as admin: powercfg -h off.
 
 **Visual Studio preferences:**
 
-Visual Studio 2015: \Documents\Visual Studio 2015
+Visual Studio 2015:<br>
+\Documents\Visual Studio 2015
 
 Visual Studio 2017:
 1. \AppData\Local\Microsoft\VisualStudio\
