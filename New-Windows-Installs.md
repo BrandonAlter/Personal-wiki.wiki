@@ -28,7 +28,8 @@ To turn Hibernation off: run Command prompt as admin and type: powercfg -h off.
 
 ----
 # 4. Transferring preferences:
-1. Most applications' preferences are in: _User/AppData/Roaming_. (If the AppData directory isn't visible, search for Show Hidden Files and turn it on.)
+1. Most applications' preferences are in: _User/AppData/Roaming_. 
+    * (If the AppData directory isn't visible, search for Show Hidden Files and turn it on.)
 1. iTunes: the preferences are in: _User/Music/iTunes_.
 1. [Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
 <br><br><br>
