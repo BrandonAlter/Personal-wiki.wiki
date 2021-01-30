@@ -18,7 +18,7 @@ To turn hibernation off: run Command prompt as admin and type: powercfg -h off.
 ----
 # 3. Transferring preferences:
 1. iTunes: the library is not in AppData, but rather in _User/Music/iTunes_.
-1. cat
+1. [Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
 <br><br><br>
 
 ----
