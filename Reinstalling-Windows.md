@@ -1,6 +1,8 @@
 # 1. Programs:
-It's most secure to use as your daily Windows account an account without administrative privileges. So when installing programs, try to install for all users.
-<br>
+It's most secure to use as your daily Windows account an account without administrative privileges.
+
+So when installing programs, try to install for all users.
+<br><br><br>
 
 ----
 # 2. Turn off Hibernate: 
@@ -8,22 +10,22 @@ Hibernate saves the session to the hard drive, and powers off the computer. If y
 
 Costs of using hibernate:
 1. "When computers boot from being powered off, there's a surge of power. Doing so frequently throughout the day can decrease the lifespan of the PC."[^](https://www.pandasecurity.com/en/mediacenter/tips/turn-computer-off/)
-1. Writing the session to the hard disk decreases the lifespan of the disk. (When hibernate is enabled, is Windows frequently writing to the Hiberfil.sys file to allow quick hibernation in case the user selects it?)
+1. Writing the session to the hard disk decreases the lifespan of the disk. (And when hibernate is enabled, is Windows frequently writing to the Hiberfil.sys file?)
 
-To turn hibernation off: Command prompt as admin: powercfg -h off.
-<br><br>
+To turn hibernation off: run Command prompt as admin and type: powercfg -h off.
+<br><br><br>
 
 ----
 # 3. Transferring preferences:
-1.iTunes: the library is not in AppData, but rather in User/Music/iTunes.
-1.[Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
-<br><br>
+1. iTunes: the library is not in AppData, but rather in User/Music/iTunes.
+1. cat
+<br><br><br>
 
 ----
 # 4. Desktop shortcuts:
 RMB on desktop > Create Shortcut > Paste location:<br>
 ms-settings:nightlight
-<br><br>
+<br><br><br>
 
 ----
 See also:
