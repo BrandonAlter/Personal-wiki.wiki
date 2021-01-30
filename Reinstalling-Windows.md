@@ -12,7 +12,7 @@ So when installing programs, try to install for all users.
 <br><br><br>
 
 ----
-# 2. Turn off Hibernate: 
+# 3. Turn off Hibernate: 
 Hibernate saves the session to the hard drive, and powers off the computer. If you never use it, turning it off removes the Hiberfil.sys file, which is ~7gb. 
 
 Costs of using hibernate:
@@ -25,18 +25,19 @@ To turn Hibernation off: run Command prompt as admin and type: powercfg -h off.
 <br><br><br>
 
 ----
-# 3. Transferring preferences:
+# 4. Transferring preferences:
 1. iTunes: the library is not in AppData, but rather in _User/Music/iTunes_.
 1. [Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
 <br><br><br>
 
 ----
-# 4. Desktop shortcuts:
+# 5. Desktop shortcuts:
 To create shortcuts to Windows functions:<br>
-&nbsp;&nbsp;RMB on desktop > Create Shortcut > Paste location:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;ms-settings:nightlight
+&nbsp;&nbsp;RMB on desktop > Create Shortcut > Paste location.
+1.ms-settings:nightlight
+1.ms-settings:windowsupdate
 <br><br><br>
 
 ----
-# 5. See also:
+# 6. See also:
 1. [Activating the old Windows Photo Viewer](https://github.com/BrandonAlter/Personal-wiki/wiki/Activating-the-old-Windows-Photo-Viewer)
