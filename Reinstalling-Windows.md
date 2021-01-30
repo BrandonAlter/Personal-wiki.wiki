@@ -30,7 +30,7 @@ To turn hibernation off: run Command prompt as admin and type: powercfg -h off.
 
 ----
 # 4. Desktop shortcuts:
-To create shortcuts to Windows functions:
+To create shortcuts to Windows functions:<br>
 &nbsp;&nbsp;RMB on desktop > Create Shortcut > Paste location:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;ms-settings:nightlight
 <br><br><br>
