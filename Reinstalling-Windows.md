@@ -8,7 +8,6 @@ So when installing programs, try to install for all users.
 # 2. Security:
 1. Search for _User Account Control_. Set it to max.
 1. Search for _Remote Assistance_. Make sure it's disabled.
-
 <br><br><br>
 
 ----
