@@ -16,27 +16,12 @@ To turn hibernation off: Command prompt as admin: powercfg -h off.
 **iTunes:**  library is in Agesilaus/Music/iTunes, not AppData.
 
 <br>
-**Visual Studio preferences:**
-
-Visual Studio 2015:<br>
-\Documents\Visual Studio 2015
-
-Visual Studio 2017:
-1. \AppData\Local\Microsoft\VisualStudio\
-1. \AppData\Roaming\Microsoft\VisualStudio\
-
-<br>
-**Setting up Code Snippets:**<br>
-Tools > Code Snippets Mgr > Language:C#. Add location.
-
+[Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences/).
 ----
 # 4. Desktop shortcuts:
 RMB on desktop > Create Shortcut > Paste location:<br>
 ms-settings:nightlight
 
 ----
-# 5. Old Photo Viewer:
-The pre-Windows 10 Photo Viewer is still in Windows, but is hidden. To unhide it in the registry, download [this](https://github.com/BrandonAlter/Personal-wiki/blob/main/Activate-Photo-Viewer-on-Windows-10.zip) .reg script, and double-click it. (You can open the script in notepad to see what it does.) 
-
-1. Old: This is the photo viewer with a white background, and zooming in pixelates the image.
-1. New: The new Windows 10 image viewer can still be used normally. (It has a black background, and zooming in is smooth.)
+See also:
+1. [Activating the old Windows Photo Viewer](https://github.com/BrandonAlter/Personal-wiki/wiki/Activating-the-old-Windows-Photo-Viewer)
