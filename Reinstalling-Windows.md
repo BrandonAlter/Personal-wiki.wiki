@@ -3,12 +3,14 @@ It's most secure to use as your daily Windows account an account without adminis
 
 So when installing programs, try to install for all users.
 <br><br><br>
+
 ----
 # 2. Security:
 1. Search for _User Account Control_. Set it to max.
 1. Search for _Remote Assistance_. Make sure it's disabled.
 
 <br><br><br>
+
 ----
 # 2. Turn off Hibernate: 
 Hibernate saves the session to the hard drive, and powers off the computer. If you never use it, turning it off removes the Hiberfil.sys file, which is ~7gb. 
