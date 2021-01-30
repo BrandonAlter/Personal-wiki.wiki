@@ -7,5 +7,5 @@ Visual Studio 2017:
 1. \AppData\Roaming\Microsoft\VisualStudio\
 
 <br>
-**Setting up Code Snippets in Visual Studio**
+Setting up Code Snippets in Visual Studio<br>
 Tools > Code Snippets Mgr > Language:C# > Add location.
