@@ -24,7 +24,7 @@ To turn hibernation off: run Command prompt as admin and type: powercfg -h off.
 ----
 # 4. Desktop shortcuts:
 RMB on desktop > Create Shortcut > Paste location:<br>
-ms-settings:nightlight
+  ms-settings:nightlight
 <br><br><br>
 
 ----
