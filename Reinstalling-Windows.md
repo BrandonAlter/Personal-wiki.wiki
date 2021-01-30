@@ -28,5 +28,5 @@ ms-settings:nightlight
 <br><br><br>
 
 ----
-See also:
+# 5. See also:
 1. [Activating the old Windows Photo Viewer](https://github.com/BrandonAlter/Personal-wiki/wiki/Activating-the-old-Windows-Photo-Viewer)
