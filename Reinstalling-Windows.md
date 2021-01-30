@@ -1,7 +1,10 @@
 # 1. Programs:
 When installing programs, try to install for all users. It's most secure to use as your daily Windows account an account without administrative privileges.
 
-Old Photo Viewer: double click this .reg script to unhide in the registry the old Windows Photo Viewer.
+**Old Photo Viewer: **
+Download [this](https://github.com/BrandonAlter/Personal-wiki/blob/main/Old-Photo-Viewer-on-Windows-10/Activate%20old%20Windows%20Photo%20Viewer%20on%20Windows%2010.reg) .reg script, and double-click it to unhide the old, pre-Windows-10 Photo Viewer in the registry. (You can open the script in notepad to see what it does.) 
+
+This is the image viewer with a white background, and zooming in pixelates the image. The new image viewer (black background, and zooming in is smooth) can still be used normally. 
 
 ----
 #2. Turn off Hibernate: 
