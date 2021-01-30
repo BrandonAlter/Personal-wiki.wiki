@@ -11,18 +11,19 @@ Costs of using hibernate:
 1. Writing the session to the hard disk decreases the lifespan of the disk. (When hibernate is enabled, is Windows frequently writing to the Hiberfil.sys file to allow quick hibernation in case the user selects it?)
 
 To turn hibernation off: Command prompt as admin: powercfg -h off.
-<br>
+<br><br>
 
 ----
 # 3. Transferring preferences:
 1.iTunes: the library is not in AppData, but rather in User/Music/iTunes.
-<br>
+1.[Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
+<br><br>
 
 ----
 # 4. Desktop shortcuts:
 RMB on desktop > Create Shortcut > Paste location:<br>
 ms-settings:nightlight
-<br>
+<br><br>
 
 ----
 See also:
