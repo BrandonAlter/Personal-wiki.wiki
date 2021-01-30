@@ -1,7 +1,7 @@
 # 1. Programs:
 It's most secure to use as your daily Windows account an account without administrative privileges.
 
-So when installing programs, try to install for all users.
+So when installing programs, try to install for all users, otherwise you'd need to install the program again for each new user.
 <br><br><br>
 
 ----
