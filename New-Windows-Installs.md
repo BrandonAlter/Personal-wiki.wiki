@@ -1,13 +1,13 @@
-# 1. Install programs for all users:
-It's most secure to use as your daily Windows account one without administrative privileges.
-
-So when installing programs, try to install for all users, otherwise you'd need to install the program again for each user.
+# 1. Security:
+1. Search for _User Account Control_. Set it to max.
+1. Search for _Remote Assistance_. Make sure it's disabled.
 <br><br><br>
 
 ----
-# 2. Security:
-1. Search for _User Account Control_. Set it to max.
-1. Search for _Remote Assistance_. Make sure it's disabled.
+# 2. Install programs for all users:
+It's most secure to use as your daily Windows account one without administrative privileges.
+
+So when installing programs, try to install for all users, otherwise you'd need to install the program again for each user.
 <br><br><br>
 
 ----
