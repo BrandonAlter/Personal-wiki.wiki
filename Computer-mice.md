@@ -5,7 +5,7 @@ Acceleration curve:
 1. This program can be used to, for example, increase the maximum speed when you move the mouse quickly.
 
 ***
-Different mouse shapes are more comfortable for different mouse grips.
+Different mouse shapes are more comfortable for different mouse grips. Once you know your grip style, you can search Amazon customer reviews for users giving their experience of the mouse with that grip style.
 ![Mouse grips](https://github.com/BrandonAlter/Personal-wiki/blob/main/Mouse%20grips%20-%20palm,%20claw,%20fingertip.jpg?raw=true)
 
 Discussion: [Mouse grips for gaming](https://gaminggem.com/best-mouse-grip-for-gaming/).
