@@ -1,6 +1,6 @@
 # 1. Security:
 1. Search for _User Account Control_. Set it to max.
-1. Search for _Remote Assistance_.
+1. Search for _Remote Access.
    1. Launch "Allow remote access to your computer." 
    1. Uncheck the "Allow remote access" checkbox.[^](https://www.laptopmag.com/articles/disable-remote-desktop)
 <br><br><br>
