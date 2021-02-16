@@ -10,10 +10,18 @@
 # 2. Sugru (moldable glue):
 Some users use this glue on mouse buttons to make them more easily reachable, or on the contours of the mouse to change the shape.
 
+
 <br>
 
 ***
-# 3. Mouse grips:
+# 3. Disassembling mice:
+1. The screws are under the mouse feet. (Not all feet have screws under them, so watch a disassembly video for your mouse first.) 
+1. The teflon feet tend to get damaged when removing them, but you can replace them by ordering a replacement for your model mouse, or ordering a [teflon sheet](https://www.mcmaster.com/standard-ptfe-sheets/), and cutting out replacements in the same shape ([source](https://www.fictiv.com/teardowns/teardown-showdown-logitech-gaming-mouse-edition-g600-mmo-vs-g502-proteus-spectrum)).
+
+<br>
+
+***
+# 4. Mouse grips:
 1. Different mouse shapes are more comfortable for different mouse grips.
 1. You can search Amazon customer reviews for users giving their experience of the mouse using your preferred grip.
 1. [This youtuber]()'s reviews of mice include charts for which hand measurements will feel comfortable using which grips on the mouse.
