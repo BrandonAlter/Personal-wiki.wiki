@@ -1,8 +1,8 @@
 # 1. Acceleration curve:
-1. Windows: [This free utility](https://github.com/BrandonAlter/Personal-wiki/raw/main/Mouse%20speed%20-%20CustomCurve.zip) allows customizing the mouse acceleration curve. 
-1. If you have _Enhance Pointer Precision_ on, the cursor's movement is multiplied when you move the mouse quickly.
-   1. (In Mouse Properties > Pointer Options tab.)
+1. Windows: [This free utility](https://github.com/BrandonAlter/Personal-wiki/raw/main/Mouse%20speed%20-%20CustomCurve.zip) allows customizing the mouse acceleration curve.
 1. This utility can be used to, for example, increase the maximum speed when you move the mouse quickly.
+1. (If you have _Enhance Pointer Precision_ on, the cursor's movement is multiplied when you move the mouse quickly.)
+   1. (Turned on in Mouse Properties > Pointer Options tab.)
 
 <br>
 
