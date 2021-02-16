@@ -14,7 +14,9 @@ Some users use this glue on mouse buttons to make them more easily reachable, or
 
 ***
 # 3. Mouse grips:
-Different mouse shapes are more comfortable for different mouse grips. You can search Amazon customer reviews for users giving their experience of the mouse using your preferred grip.
+1. Different mouse shapes are more comfortable for different mouse grips.
+1. You can search Amazon customer reviews for users giving their experience of the mouse using your preferred grip.
+1. [This youtuber]()'s reviews of mice include charts for which hand measurements will feel comfortable using which grips on the mouse.
 ![Mouse grips](https://github.com/BrandonAlter/Personal-wiki/blob/main/Mouse%20grips%20-%20palm,%20claw,%20fingertip.jpg?raw=true)
 
 Discussion: [Mouse grips for gaming](https://gaminggem.com/best-mouse-grip-for-gaming/).
