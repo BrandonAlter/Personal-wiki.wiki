@@ -16,7 +16,7 @@ Some users use this glue on mouse buttons to make them more easily reachable, or
 ***
 # 3. Disassembling mice:
 1. The screws are under the mouse feet. (Not all feet have screws under them, so watch a disassembly video for your mouse first.) 
-1. The teflon feet tend to get damaged when removing them, but you can replace them by ordering a replacement for your model mouse, or ordering a [teflon sheet](https://www.mcmaster.com/standard-ptfe-sheets/), and cutting out replacements in the same shape. [[Source](https://www.fictiv.com/teardowns/teardown-showdown-logitech-gaming-mouse-edition-g600-mmo-vs-g502-proteus-spectrum).]
+1. The teflon feet tend to get damaged when removing them, but you can replace them by ordering a replacement for your mouse model, or ordering a [teflon sheet](https://www.mcmaster.com/standard-ptfe-sheets/), and cutting out replacements in the same shape. [[Source](https://www.fictiv.com/teardowns/teardown-showdown-logitech-gaming-mouse-edition-g600-mmo-vs-g502-proteus-spectrum).]
 
 <br>
 
