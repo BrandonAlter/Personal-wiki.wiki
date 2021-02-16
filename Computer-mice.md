@@ -4,13 +4,17 @@
    1. (In Mouse Properties > Pointer Options tab.)
 1. This utility can be used to, for example, increase the maximum speed when you move the mouse quickly.
 
+
+
 ***
 # 2. Sugru (moldable glue):
 Some users use this glue on mouse buttons to make them more easily reachable, or on the contours of the mouse to change the shape.
 
+
+
 ***
 # 3. Mouse grips:
-Different mouse shapes are more comfortable for different mouse grips. Once you know your grip, you can search Amazon customer reviews for users giving their experience of the mouse with that grip.
+Different mouse shapes are more comfortable for different mouse grips. You can search Amazon customer reviews for users giving their experience of the mouse using your preferred grip.
 ![Mouse grips](https://github.com/BrandonAlter/Personal-wiki/blob/main/Mouse%20grips%20-%20palm,%20claw,%20fingertip.jpg?raw=true)
 
 Discussion: [Mouse grips for gaming](https://gaminggem.com/best-mouse-grip-for-gaming/).
