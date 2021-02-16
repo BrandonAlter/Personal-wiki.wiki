@@ -15,8 +15,8 @@ Some users use this glue on mouse buttons to make them more easily reachable, or
 
 ***
 # 3. Disassembling mice:
-1. The screws are under the mouse feet. (Not all feet have screws under them, so watch a disassembly video for your mouse first.) 
-1. The teflon feet tend to get damaged when removing them, but you can replace them by ordering a replacement for your mouse model, or ordering a [teflon sheet](https://www.mcmaster.com/standard-ptfe-sheets/), and cutting out replacements in the same shape. [[Source](https://www.fictiv.com/teardowns/teardown-showdown-logitech-gaming-mouse-edition-g600-mmo-vs-g502-proteus-spectrum).]
+1. Screws: The screws are under the mouse feet. (Not all feet have screws under them, so watch a disassembly video for your mouse first.) 
+1. Feet: The teflon feet tend to get damaged when removing them, but you can replace them by ordering a replacement for your mouse model, or ordering a [teflon sheet](https://www.mcmaster.com/standard-ptfe-sheets/), and cutting out replacements in the same shape. [[Source](https://www.fictiv.com/teardowns/teardown-showdown-logitech-gaming-mouse-edition-g600-mmo-vs-g502-proteus-spectrum).]
 
 <br>
 
@@ -24,7 +24,6 @@ Some users use this glue on mouse buttons to make them more easily reachable, or
 # 4. Mouse grips:
 1. Different mouse shapes are more comfortable for different mouse grips.
 1. You can search Amazon customer reviews for users giving their experience of the mouse using your preferred grip.
-1. [This youtuber]()'s reviews of mice include charts for which hand measurements will feel comfortable using which grips on the mouse.
 
 ![Mouse grips](https://github.com/BrandonAlter/Personal-wiki/blob/main/Mouse%20grips%20-%20palm,%20claw,%20fingertip.jpg?raw=true)
 
