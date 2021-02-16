@@ -5,11 +5,13 @@
 1. This utility can be used to, for example, increase the maximum speed when you move the mouse quickly.
 
 <br>
+
 ***
 # 2. Sugru (moldable glue):
 Some users use this glue on mouse buttons to make them more easily reachable, or on the contours of the mouse to change the shape.
 
 <br>
+
 ***
 # 3. Mouse grips:
 1. Different mouse shapes are more comfortable for different mouse grips.
