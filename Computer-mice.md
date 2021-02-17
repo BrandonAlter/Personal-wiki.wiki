@@ -9,7 +9,7 @@
 ***
 # 2. Sugru (moldable glue):
 Some users use this glue on mouse buttons to make them more easily reachable, or on the contours of the mouse to change the shape.
-
+https://i.imgur.com/kc7DEXW.jpg
 
 <br>
 
@@ -24,6 +24,7 @@ Some users use this glue on mouse buttons to make them more easily reachable, or
 1. **Weight:** 
    1. Some users [drill holes](https://youtu.be/JHJy8H2H1i0?t=904) in the mouse shell and internal skeleton to reduce weight. 
    1. Lining holes with thin plastic would prevent dust from getting inside and potentially causing problems down the road, such as internal button switches needing to be cleaned.
+   1. https://www.reddit.com/r/mousegore/comments/lg0ftw/38_gram_logitech_superlight_with_kailh_switches/
 <br>
 
 ***
