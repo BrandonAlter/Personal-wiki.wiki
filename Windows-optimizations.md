@@ -1,5 +1,6 @@
 # 1. Force dark mode:
-In Chrome, paste this into the address bar to force all sites to use dark mode: chrome://flags/#enable-force-dark
+In Chrome, paste this into the address bar to force all sites to use dark mode: 
+``chrome://flags/#enable-force-dark
 <br><br><br>
 
 ----
@@ -49,7 +50,7 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 <br><br><br>
 
 ----
-# 4. Transferring preferences:
+# 7. Transferring preferences:
 1. Most applications' preferences are in: _[User]/AppData/Roaming_. 
     * (If the _AppData_ directory isn't visible, search for _Show Hidden Files_ and turn it on.)
 1. iTunes preferences are in: _[User]/Music/iTunes_.
