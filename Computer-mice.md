@@ -15,9 +15,14 @@ Some users use this glue on mouse buttons to make them more easily reachable, or
 
 ***
 # 3. Disassembling mice:
-1. **Screws:** The screws are under the mouse feet. (Not all feet have screws under them, so first watch a disassembly video for your mouse (or do a google search).) 
-1. **Feet:** The teflon feet tend to get damaged when removing them, but you can replace them by ordering a replacement for your mouse model, or ordering a [teflon sheet](https://www.mcmaster.com/standard-ptfe-sheets/), and cutting out replacements in the same shape. [[Source](https://www.fictiv.com/teardowns/teardown-showdown-logitech-gaming-mouse-edition-g600-mmo-vs-g502-proteus-spectrum).]
-1. **Weight:** some users [drill holes](https://youtu.be/JHJy8H2H1i0?t=904) in the mouse shell and internal skeleton to reduce weight. 
+1. **Screws:** 
+   1. The screws are under the mouse feet. 
+   1. (Not all feet have screws under them, so first watch a disassembly video for your mouse (or do a google search).) 
+1. **Feet:**
+   1. The teflon feet tend to get damaged when removing them.
+   1. But you can replace them by ordering a replacement for your mouse model, or ordering a [teflon sheet](https://www.mcmaster.com/standard-ptfe-sheets/), and cutting out replacements in the same shape. [[Source](https://www.fictiv.com/teardowns/teardown-showdown-logitech-gaming-mouse-edition-g600-mmo-vs-g502-proteus-spectrum).]
+1. **Weight:** 
+   1. Some users [drill holes](https://youtu.be/JHJy8H2H1i0?t=904) in the mouse shell and internal skeleton to reduce weight. 
    1. Lining holes with thin plastic would prevent dust from getting inside and potentially causing problems down the road, such as internal button switches needing to be cleaned.
 <br>
 
