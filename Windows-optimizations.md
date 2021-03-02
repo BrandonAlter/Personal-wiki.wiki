@@ -46,7 +46,7 @@ Hibernate saves the session to the hard drive, and powers off the computer. If y
 
 <br>
 To turn Hibernation off, run Command prompt as admin, and paste:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;powercfg -h off
+`powercfg -h off`
 <br><br><br>
 
 ----
