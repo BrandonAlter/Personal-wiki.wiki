@@ -1,6 +1,6 @@
 # 1. Force dark mode:
 In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
-`cat`
+`cat`<br>
 In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
 `chrome://flags/#enable-force-dark`
 <br><br><br>
@@ -14,6 +14,11 @@ To create shortcuts to Windows functions:<br>
 2. ms-settings:windowsupdate
 <br><br><br>
 
+In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
+`cat`<br>
+In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
+`chrome://flags/#enable-force-dark`
+<br><br><br>
 ----
 # 3. Activate old Photo Viewer:
 [Activating the old Windows Photo Viewer](https://github.com/BrandonAlter/Personal-wiki/wiki/Activating-the-old-Windows-Photo-Viewer)
