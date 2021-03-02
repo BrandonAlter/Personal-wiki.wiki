@@ -48,7 +48,6 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 `powercfg -h off`
 
 <br><br><br>
-
 ----
 # 7. Transferring preferences:
 1. Most applications' preferences are in: _[User]/AppData/Roaming_. 
