@@ -49,8 +49,7 @@ Imode:<br>
 `chrome://flags/#enable-force-dark`
 
 <br>
-To turn Hibernation off, run Command prompt as admin, and paste:<br>
-`powercfg -h off`
+
 <br><br><br>
 
 ----
