@@ -45,6 +45,12 @@ Hibernate saves the session to the hard drive, and powers off the computer. If y
 (These costs aren't incurred by Sleep, which merely puts the computer in a low-power state.)
 
 <br>
+In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
+`cat`<br>
+In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
+`chrome://flags/#enable-force-dark`
+<br><br><br>
+
 To turn Hibernation off, run Command prompt as admin, and paste:<br>
 `powercfg -h off`
 <br><br><br>
