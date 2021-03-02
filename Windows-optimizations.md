@@ -46,6 +46,9 @@ Hibernate saves the session to the hard drive, and powers off the computer. If y
 
 <br>
 To turn Hibernation off, run Command prompt as admin, and paste:<br>
+`chrome://flags/#enable-force-dark`
+<br><br><br>
+To turn Hibernation off, run Command prompt as admin, and paste:<br>
 `powercfg -h off`
 <br><br><br>
 
