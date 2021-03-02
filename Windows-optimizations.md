@@ -1,5 +1,7 @@
 # 1. Force dark mode:
 In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
+`cat`
+In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
 `chrome://flags/#enable-force-dark`
 <br><br><br>
 
