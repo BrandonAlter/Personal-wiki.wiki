@@ -19,10 +19,13 @@ To create shortcuts to Windows functions:<br>
 
 ----
 # 4. Security:
-1. Search for _User Account Control_. Set it to max.
-1. Search for _Remote Access.
+1. _User Account Control_. Set it to max.
+1. _Remote Access_.
    1. Launch "Allow remote access to your computer." 
    1. Uncheck the "Allow remote access" checkbox.[^](https://www.laptopmag.com/articles/disable-remote-desktop)
+1. _Random hardware addresses_.
+   1. Set it to Change Daily.[^](https://answers.microsoft.com/en-us/windows/forum/all/real-difference-between-on-and-change-daily-random/e163e27b-4eca-43f2-be5e-9a8ab4f31f81)
+   1. (Find it by searching for WiFi, then clicking your network.)
 <br><br><br>
 
 ----
