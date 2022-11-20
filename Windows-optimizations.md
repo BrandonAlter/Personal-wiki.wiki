@@ -37,15 +37,15 @@ So when installing programs, try to install for all users, otherwise you'd need 
 
 ----
 # 6. Turn off Hibernate: 
-Hibernate saves the session to the hard drive, and powers off the computer. If you never use it, turning it off removes the Hiberfil.sys file, which is ~7gb. 
+Sleep mode is preferable to Hibernate mode. 
+1. Sleep is a low-power mode in which the computer's state is kept in memory.
+1. Hibernate saves the session to the hard drive, and powers off the computer. If you never use it, turning it off removes the Hiberfil.sys file, which is ~7gb. 
 
 <br>
 
 **Costs of Hibernate:**
 1. "When computers boot from being powered off, there's a surge of power. Doing so frequently throughout the day can decrease the lifespan of the PC."[^](https://www.pandasecurity.com/en/mediacenter/tips/turn-computer-off/)
-1. Writing the session to the disk frequently can decrease its lifespan.
-
-(These costs aren't incurred by Sleep, which merely puts the computer in a low-power state.)
+1. Writing the session to the disk frequently can decrease the disk's lifespan.
 
 To turn Hibernation off, run Command prompt as admin, and paste:<br>
 `powercfg -h off`
