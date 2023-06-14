@@ -1,6 +1,7 @@
 # 1. Force dark mode:
 In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
 `chrome://flags/#enable-force-dark`
+Set it to: _With Simple CIELAB-based inversion_
 <br><br><br>
 
 ----
@@ -20,6 +21,7 @@ To create shortcuts to Windows functions:<br>
 ----
 # 4. Security:
 1. _User Account Control_. Set it to max.
+1. Search for _Core Isolation_. Turn on _memory integrity_.
 1. _Remote Access_.
    1. Launch "Allow remote access to your computer." 
    1. Uncheck the "Allow remote access" checkbox.[^](https://www.laptopmag.com/articles/disable-remote-desktop)
@@ -52,7 +54,21 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 
 <br><br><br>
 ----
-# 7. Transferring preferences:
+# 7. Make Windows not require a password when waking from sleep. 
+Command prompt as admin:<br>
+`powercfg /SETACVALUEINDEX SCHEME_CURRENT SUB_NONE CONSOLELOCK 0`
+More info: https://answers.microsoft.com/en-us/windows/forum/all/unable-to-change-sign-in-options-authentication-is/70c9ca38-d636-4ae2-b3c2-5f34e9870529
+<br><br><br>
+----
+# 8. Delete directories from an old Windows install that require permission from an old admin account.
+Command prompt as admin:<br>
+1. takeown /F "E:\a" /A /R /D Y
+1. icacls "E:\a" /T /grant administrators:F 
+1. rd /s /q "E:\a"
+More info: superuser.com.
+<br><br><br>
+----
+# 9. Transferring preferences:
 1. Most applications' preferences are in: _[User]/AppData/Roaming_. 
     * (If the _AppData_ directory isn't visible, search for _Show Hidden Files_ and turn it on.)
 1. iTunes preferences are in: _[User]/Music/iTunes_.
