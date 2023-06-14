@@ -53,7 +53,7 @@ Sleep mode is preferable to Hibernate mode.
 To turn Hibernation off, run Command prompt as admin, and paste:<br>
 `powercfg -h off`
 
-<br><br><br>
+<br><br>
 ----
 # 7. Skip requiring a password when waking from sleep:
 Command prompt as admin:<br>
@@ -61,7 +61,7 @@ Command prompt as admin:<br>
 
 ([More info](https://answers.microsoft.com/en-us/windows/forum/all/unable-to-change-sign-in-options-authentication-is/70c9ca38-d636-4ae2-b3c2-5f34e9870529))
 
-<br><br><br>
+<br><br>
 ----
 # 8. Delete leftover directories from old Windows installs that require permission from an old admin account.
 Command prompt as admin:<br>
@@ -70,11 +70,11 @@ Command prompt as admin:<br>
 1. rd /s /q "E:\a"
 More info: superuser.com.
 
-<br><br><br>
+<br><br>
 ----
 # 9. Transferring preferences:
 1. Most applications' preferences are in: _[User]/AppData/Roaming_. 
     * (If the _AppData_ directory isn't visible, search for _Show Hidden Files_ and turn it on.)
 1. iTunes preferences are in: _[User]/Music/iTunes_.
 1. [Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
-<br><br><br>
+<br><br>
