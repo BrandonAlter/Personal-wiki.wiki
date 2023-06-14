@@ -52,8 +52,8 @@ Sleep mode is preferable to Hibernate mode.
 
 To turn Hibernation off, run Command prompt as admin, and paste:<br>
 `powercfg -h off`
+<br><br><br>
 
-<br><br>
 ----
 # 7. Skip requiring a password when waking from sleep:
 Command prompt as admin:<br>
