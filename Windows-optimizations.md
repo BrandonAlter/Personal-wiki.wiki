@@ -55,7 +55,7 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 
 <br><br><br>
 ----
-# 7. Force dark mode:
+# 7. Skip requiring a password when waking from sleep:
 In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
 ` chrome://flags/#enable-force-dark `<br>
 
