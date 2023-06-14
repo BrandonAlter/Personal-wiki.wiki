@@ -55,18 +55,12 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 
 <br><br><br>
 ----
-# 7. Delete leftover directories from old Windows installs that require permission from an old admin account.
-Command prompt as admin:<br>
-`powercfg /SETACVALUEINDEX SCHEME_CURRENT SUB_NONE CONSOLELOCK 0`<br>
-More info: https://answers.microsoft.com/en-us/windows/forum/all/unable-to-change-sign-in-options-authentication-is/70c9ca38-d636-4ae2-b3c2-5f34e9870529
-<br><br><br>
-----
-# 8. Delete leftover directories from old Windows installs that require permission from an old admin account.
-Command prompt as admin:<br>
-1. takeown /F "E:\a" /A /R /D Y
-1. icacls "E:\a" /T /grant administrators:F 
-1. rd /s /q "E:\a"
-More info: superuser.com.
+# 7. Force dark mode:
+In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
+` chrome://flags/#enable-force-dark `<br>
+
+Set it to:  _Simple CIELAB-based inversion_
+
 <br><br><br>
 ----
 # 9. Transferring preferences:
