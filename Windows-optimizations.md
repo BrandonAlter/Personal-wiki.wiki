@@ -59,7 +59,16 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 Command prompt as admin:<br>
 ` powercfg /SETACVALUEINDEX SCHEME_CURRENT SUB_NONE CONSOLELOCK 0 `<br>
 
-[More info](https://answers.microsoft.com/en-us/windows/forum/all/unable-to-change-sign-in-options-authentication-is/70c9ca38-d636-4ae2-b3c2-5f34e9870529)
+([More info](https://answers.microsoft.com/en-us/windows/forum/all/unable-to-change-sign-in-options-authentication-is/70c9ca38-d636-4ae2-b3c2-5f34e9870529))
+
+<br><br><br>
+----
+# 8. Delete leftover directories from old Windows installs that require permission from an old admin account.
+Command prompt as admin:<br>
+1. takeown /F "E:\a" /A /R /D Y
+1. icacls "E:\a" /T /grant administrators:F 
+1. rd /s /q "E:\a"
+More info: superuser.com.
 
 <br><br><br>
 ----
