@@ -1,7 +1,7 @@
 # 1. Force dark mode:
 In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
-`chrome://flags/#enable-force-dark`
-Set it to: _With Simple CIELAB-based inversion_
+` chrome://flags/#enable-force-dark `<br>
+Set it to:  _With Simple CIELAB-based inversion_
 <br><br><br>
 
 ----
@@ -21,7 +21,7 @@ To create shortcuts to Windows functions:<br>
 ----
 # 4. Security:
 1. _User Account Control_. Set it to max.
-1. Search for _Core Isolation_. Turn on _memory integrity_.
+1. _Core Isolation_. Turn on _memory integrity_.
 1. _Remote Access_.
    1. Launch "Allow remote access to your computer." 
    1. Uncheck the "Allow remote access" checkbox.[^](https://www.laptopmag.com/articles/disable-remote-desktop)
@@ -54,9 +54,9 @@ To turn Hibernation off, run Command prompt as admin, and paste:<br>
 
 <br><br><br>
 ----
-# 7. Make Windows not require a password when waking from sleep. 
+# 7. Skip requiring a password when waking from sleep.<br>
 Command prompt as admin:<br>
-`powercfg /SETACVALUEINDEX SCHEME_CURRENT SUB_NONE CONSOLELOCK 0`
+`powercfg /SETACVALUEINDEX SCHEME_CURRENT SUB_NONE CONSOLELOCK 0`<br>
 More info: https://answers.microsoft.com/en-us/windows/forum/all/unable-to-change-sign-in-options-authentication-is/70c9ca38-d636-4ae2-b3c2-5f34e9870529
 <br><br><br>
 ----
