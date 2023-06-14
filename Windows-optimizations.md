@@ -64,10 +64,10 @@ Command prompt as admin:<br>
 <br><br>
 ----
 # 8. Delete leftover directories from old Windows installs that require permission from an old admin account.
-Command prompt as admin:<br>
-1. takeown /F "E:\a" /A /R /D Y
-1. icacls "E:\a" /T /grant administrators:F 
-1. rd /s /q "E:\a"
+Command prompt as admin these 3 prompts:<br>
+1. takeown /F "C:\old" /A /R /D Y
+1. icacls "C:\old" /T /grant administrators:F 
+1. rd /s /q "C:\old"
 More info: superuser.com.
 
 <br><br>
