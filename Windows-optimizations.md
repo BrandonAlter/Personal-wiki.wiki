@@ -67,7 +67,7 @@ Command prompt as admin:<br>
 Command prompt as admin these 3 instructions:<br>
 1. takeown /F "C:\old" /A /R /D Y
 1. icacls "C:\old" /T /grant administrators:F 
-1. rd /s /q "C:\old"<br>
+1. rd /s /q "C:\old"<br><br>
 More info: superuser.com.
 
 <br><br>
