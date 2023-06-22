@@ -74,3 +74,8 @@ More info: superuser.com.
 1. iTunes preferences are in: _[User]/Music/iTunes_.
 1. [Transferring Visual Studio preferences](https://github.com/BrandonAlter/Personal-wiki/wiki/Transferring-Visual-Studio-preferences).
 <br><br>
+
+----
+# 10. Windows 11:
+1. Remove window and menu transitions by searching for Visual Effects.
+<br><br>
