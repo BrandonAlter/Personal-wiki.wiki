@@ -23,7 +23,7 @@ To create shortcuts to Windows functions:<br>
 # 4. Security:
 1. _User Account Control_: set to max.
 1. _Core Isolation_: turn on _memory integrity_.
-1. _Remote Access_.
+1. _Block Remote Access_.
    1. Launch "Allow remote access to your computer." 
    1. Uncheck the "Allow remote access" checkbox.[^](https://www.laptopmag.com/articles/disable-remote-desktop)
 1. _Random hardware addresses_.
@@ -40,7 +40,7 @@ So when installing programs, try to install for all users, otherwise you'd need 
 
 ----
 # 6. Turn off Hibernate:
-To turn Hibernation off, run Command prompt as admin, and paste:<br>
+To turn Hibernation off, run Cmd as admin, and paste:<br>
 `powercfg -h off`
 <br><br>
 Sleep mode (saving session to memory and maintain low-power) is preferable to Hibernate mode (write to disk and turn off) because: 
@@ -52,7 +52,7 @@ Turning off Hibernate removes the Hiberfil.sys file, which is ~7gb.
 
 ----
 # 7. Skip requiring a password when waking from sleep:
-Command prompt as admin:<br>
+Cmd as admin:<br>
 ` powercfg /SETACVALUEINDEX SCHEME_CURRENT SUB_NONE CONSOLELOCK 0 `<br>
 
 ([More info](https://answers.microsoft.com/en-us/windows/forum/all/unable-to-change-sign-in-options-authentication-is/70c9ca38-d636-4ae2-b3c2-5f34e9870529))
@@ -60,7 +60,7 @@ Command prompt as admin:<br>
 <br><br>
 ----
 # 8. Delete leftover directories from old Windows installs that require permission from an old admin account.
-Command prompt as admin these 3 instructions:<br>
+Cmd as admin these 3 instructions:<br>
 1. takeown /F "C:\old" /A /R /D Y
 1. icacls "C:\old" /T /grant administrators:F 
 1. rd /s /q "C:\old"<br><br>
