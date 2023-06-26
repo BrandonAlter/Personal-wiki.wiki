@@ -1,5 +1,5 @@
 # 1. Force dark mode:
-In Chrome, paste this into the address bar to force all sites to use dark mode:<br>
+In Chrome, to force all sites to use dark mode, paste this into the address bar:<br>
 ` chrome://flags/#enable-force-dark `<br>
 
 Set it to:  _Simple CIELAB-based inversion_
