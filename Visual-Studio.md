@@ -1,4 +1,4 @@
-1. [Hide the Screwdriver ("quick actions") in the margin](https://marketplace.visualstudio.com/items?itemName=JustinClareburtMSFT.HotSettings)
+1. [Hide the screwdriver in the margin](https://marketplace.visualstudio.com/items?itemName=JustinClareburtMSFT.HotSettings)
    1. After installing, right-click on the margin for options.
    1. [This](https://marketplace.visualstudio.com/items?itemName=vs-publisher-403103.HideLightbulbMargin) extension was good in VS 2019, but it's unclear if it's compatible with later versions.
 1. Ctrl+Tab switches to previous files.
