@@ -61,9 +61,9 @@ Cmd as admin:<br>
 ----
 # 8. Delete leftover directories from old Windows installs that require permission from an old admin account.
 Cmd as admin these 3 instructions:<br>
-1. takeown /F "C:\old" /A /R /D Y
-1. icacls "C:\old" /T /grant administrators:F 
-1. rd /s /q "C:\old"<br><br>
+1. takeown /F "D:\old" /A /R /D Y
+1. icacls "D:\old" /T /grant administrators:F 
+1. rd /s /q "D:\old"<br><br>
 More info: superuser.com.
 
 <br><br>
