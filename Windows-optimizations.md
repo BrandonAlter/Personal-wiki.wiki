@@ -77,6 +77,6 @@ More info: superuser.com.
 
 ----
 # 10. Windows 11:
-1. Remove window and menu transitions, which slow down navigation, by searching for Visual Effects.
-1. Make Teams no longer launch on startup. Search for Teams, then select App Settings on the right panel of the Start menu.
+1. To remove window and menu transitions, which slow down navigation, search for Visual Effects.
+1. To make Teams no longer launch on startup, search for Teams, then select App Settings on the right panel of the Start menu.
 <br><br>
