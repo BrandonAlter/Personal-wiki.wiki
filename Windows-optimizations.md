@@ -80,4 +80,7 @@ More info: superuser.com.
 1. To remove window and menu transitions, which slow navigation, search for Visual Effects.
 1. Taskbar: right-click > taskbar behaviors > alignment: left. Widgets: off.
 1. If Teams is launching on startup, search for Teams, then select App Settings on the right panel of the Start menu.
+1. Disable SysMain (formerly Superfetch). It preloads your apps into RAM in case you'll open them. If you don't need that:
+   1. Open Run (Windows + R), type "services.msc"
+   1. Find "SysMain", set Startup type to "Disabled", and stop the service[2](https://beebom.com/how-fix-100-disk-usage-windows-11/).
 <br><br>
