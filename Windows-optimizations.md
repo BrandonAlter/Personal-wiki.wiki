@@ -3,7 +3,7 @@ In Chrome, to force all sites to use dark mode, paste this into the address bar:
 ` chrome://flags/#enable-force-dark `<br>
 This also works in any browseres based on Chromium, including Edge and Brave.
 
-Set it to either Enabled, or _Simple CIELAB-based inversion_
+Set it to either Enabled, or _Simple CIELAB-based inversion_, and restart browser.
 <br><br><br>
 
 ----
