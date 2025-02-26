@@ -11,7 +11,7 @@ Set it to either Enabled, or _Simple CIELAB-based inversion_, and restart browse
 To turn Hibernation off, run Cmd as admin, and paste:<br>
 `powercfg -h off`
 <br><br>
-Sleep mode (saving session to memory and maintain low-power) is preferable to Hibernate mode (write to disk and turn off) because: 
+Sleep mode (saving session to RAM and maintaining low-power) is preferable to Hibernate mode (write to disk and turn off) because: 
 1. "When computers boot from being powered off, there's a surge of power. Doing so frequently throughout the day can decrease the lifespan of the PC."[^](https://www.pandasecurity.com/en/mediacenter/tips/turn-computer-off/)
 1. Writing the session to the disk frequently can decrease the disk's lifespan.<br><br>
 Turning off Hibernate removes the Hiberfil.sys file, which is ~7gb. 
